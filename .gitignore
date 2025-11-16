@@ -1,0 +1,10 @@
+# Ignore all generated files
+dataset1_bert_embeddings.joblib
+dataset2_bert_embeddings.joblib
+dataset1_tfidf_matrix.npz
+dataset2_tfidf_matrix.npz
+dataset1_faiss.index
+dataset2_faiss.index
+dataset1_custom_inverted_index.joblib
+vectorizer.joblib
+.env
